@@ -164,7 +164,7 @@ Compare every AI image with the real product, side by side, at full size.
 - [How to create on-model photos from a product photo (Vietnamese)](https://emageai.studio/blog/huong-dan-tao-anh-nguoi-mau-tu-anh-san-pham) - Step-by-step guide with screenshots, including how to prepare the product photo.
 - [What is a packshot? (Vietnamese)](https://emageai.studio/blog/packshot-la-gi) - Packshot types for clothing (flat lay, ghost mannequin, detail) and when a shop needs them.
 - [Garment swap on a model photo (Vietnamese)](https://emageai.studio/blog/ghep-quan-ao-vao-anh-nguoi-mau-bang-ai) - Putting a different garment on an existing model photo, with sample prompts and what to check.
-- [Prompts for AI fashion photos (Vietnamese and English)](https://github.com/Entersight-Tech/prompt-tao-anh-thoi-trang-ai) - Prompts for on-model photos, try-on, backgrounds and fixes, each marked as run or untested.
+- [Prompts for AI fashion photos (Vietnamese and English)](https://github.com/Entersight-Tech/prompt-tao-anh-thoi-trang-ai) - Real prompts behind photos the Emage team rated 5 stars (on-model, pose change, photo edits, makeup and hair), each with its result image, inputs and image model.
 
 ### Labelling AI images
 
@@ -192,6 +192,8 @@ Use only photos, faces and model images you have the rights to, and get written 
 ## Disclosure
 
 Maintained by Entersight, the team behind Emage AI. Emage is listed under its category like any other tool.
+
+**Tiếng Việt:** Danh sách do Entersight, đội làm ra Emage AI, duy trì. Emage nằm trong danh mục của nó như mọi công cụ khác. Muốn góp thêm mục, xem [hướng dẫn đóng góp](CONTRIBUTING.md) (tiếng Anh).
 
 ## Contributing
 
