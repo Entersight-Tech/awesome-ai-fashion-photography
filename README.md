@@ -191,9 +191,9 @@ Use only photos, faces and model images you have the rights to, and get written 
 
 ## Disclosure
 
-Maintained by Entersight, the team behind Emage AI. Emage is listed under its category like any other tool.
+Maintained by Entersight, the team behind Emage AI. Emage is listed under its category like any other tool. Its own updates are in the [Emage AI release notes](https://github.com/Entersight-Tech/emage-ai-release/blob/main/README.en.md).
 
-**Tiếng Việt:** Danh sách do Entersight, đội làm ra Emage AI, duy trì. Emage nằm trong danh mục của nó như mọi công cụ khác. Muốn góp thêm mục, xem [hướng dẫn đóng góp](CONTRIBUTING.md) (tiếng Anh).
+**Tiếng Việt:** Danh sách do Entersight, đội làm ra Emage AI, duy trì. Emage nằm trong danh mục của nó như mọi công cụ khác. Các bản cập nhật của Emage nằm ở [repo riêng](https://github.com/Entersight-Tech/emage-ai-release). Muốn góp thêm mục, xem [hướng dẫn đóng góp](CONTRIBUTING.md) (tiếng Anh).
 
 ## Contributing
 
