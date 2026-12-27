@@ -42,6 +42,7 @@ Web apps and APIs, grouped by the job a shop needs done. A tool appears under mo
 - [Claid](https://claid.ai/fashion) - Generates on-model photos, lifestyle images and video from a flat lay or ghost mannequin shot.
 - [Emage AI](https://emageai.studio) - Turns flat lay or mannequin product photos into on-model photos, with try-on, pose, background, makeup and hair, packshot and upscaling tools (Vietnamese interface).
 - [FASHN](https://fashn.ai/product-to-model) - Turns flat lay, ghost mannequin or hanger photos into on-model images through a chat-style agent.
+- [Gorda Digital Lab](https://gordadigitallab.com/on-model-photos-without-a-photoshoot/) - Studio that makes on-model images from flat lay, hanger or phone photos as a managed service, with a person checking each image against the garment.
 - [Modelia](https://modelia.ai/flatlay-to-model) - Generates on-model images from flat lay apparel photos, with pose-change and image-to-video tools.
 - [Photoroom](https://www.photoroom.com/tools/virtual-model) - Shows uploaded products on AI-generated fashion models and lets you save custom models for reuse.
 - [Pixelz](https://www.pixelz.com/ai-models/) - Retouching company that produces AI fashion model images with human post-production as a managed service.
